@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Cấu hình điểm tru caập MCP của Xiaozhi",
+        "description": "Nhập địa chỉ WebSocket để kết nối với trợ lý AI Xiaozhi.",
+        "data": {
+          "client_endpoint": "Địa chỉ WebSocket",
+          "name": "Tên cấu hình",
+          "llm_hass_api": "[%key:common::config_flow::data::llm_hass_api%]"
+        },
+        "data_description": {
+          "llm_hass_api": "Phương thức điều khiển Home Assistant được cung cấp thông qua giao thức Model Context Protocol (MCP)."
+        }
+      }
+    },
+    "error": {
+      "llm_api_required": "Bạn phải chọn ít nhất một API.",
+      "single_instance_allowed": "Chỉ cho phép một cấu hình duy nhất."
+    },
+    "abort": {
+      "single_instance_allowed": "Đã tồn tại cấu hình. Chỉ cho phép một cấu hình duy nhất."
+    }
+  }
+}
